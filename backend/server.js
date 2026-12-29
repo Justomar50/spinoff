@@ -27,7 +27,11 @@ app.use("/api/lists", listsRoutes);
 app.use(notFound);
 app.use(errorHandler);
 
-// 4. Start Server
-app.listen(PORT, () => {
-  console.log(`Server is running on http://localhost:${PORT}`);
-});
+// 4. Start Server (when running locally; Vercel imports `app` directly)
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`Server is running on http://localhost:${PORT}`);
+  });
+}
+
+module.exports = app;

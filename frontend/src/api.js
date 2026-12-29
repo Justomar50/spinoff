@@ -1,5 +1,6 @@
 const API_BASE =
-  import.meta.env.VITE_API_URL || "http://localhost:5000/api/lists";
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD ? "/api/lists" : "http://localhost:5000/api/lists");
 
 async function request(url, options = {}) {
   const res = await fetch(url, {
