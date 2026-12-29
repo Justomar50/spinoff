@@ -1,5 +1,7 @@
 # SpinOff
 
+**Live Demo:** [spin-off-seven.vercel.app](https://spin-off-seven.vercel.app/)
+
 ![SpinOff Preview](./docs/preview.jpg)
 
 A full-stack elimination-mode decision wheel built with Node.js, Express, React, and GSAP. Create custom lists, spin the wheel with physics-driven motion and tactile sound, and eliminate each picked option until the final choice settles.
